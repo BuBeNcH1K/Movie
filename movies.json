@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "The Matrix",
+    "year": 1999,
+    "watched": false
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "year": 2010,
+    "watched": true
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "year": 2014,
+    "watched": false
+  },
+  {
+    "id": 4,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "watched": true
+  },
+  {
+    "id": 5,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "watched": false
+  },
+  {
+    "id": 6,
+    "title": "Shrek",
+    "year": 2003,
+    "watched": true
+  },
+  {
+    "id": 7,
+    "title": "Family Guy",
+    "year": 1999,
+    "watched": false
+  },
+  {
+    "id": 8,
+    "title": "Meet the Spartans",
+    "year": 2008,
+    "watched": false
+  },
+  {
+    "id": 9,
+    "title": "",
+    "year": 2026,
+    "watched": false
+  },
+  {
+    "id": 10,
+    "title": "",
+    "year": 2000,
+    "watched": false
+  }
+]
